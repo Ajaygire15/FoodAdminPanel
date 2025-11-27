@@ -1,0 +1,16 @@
+2025-11-07 12:10:10.668 +05:30 [INF] ✅ FoodAdminPanel started successfully!
+2025-11-07 12:21:36.923 +05:30 [INF] ✅ FoodAdminPanel started successfully!
+2025-11-07 12:32:48.448 +05:30 [INF] ✅ FoodAdminPanel started successfully!
+2025-11-07 17:06:21.215 +05:30 [INF] ✅ FoodAdminPanel started successfully!
+2025-11-07 17:25:55.565 +05:30 [INF] ✅ FoodAdminPanel started successfully!
+2025-11-07 17:28:00.428 +05:30 [INF] ✅ FoodAdminPanel started successfully!
+2025-11-07 17:28:46.219 +05:30 [INF] ✅ FoodAdminPanel started successfully!
+2025-11-07 17:29:58.514 +05:30 [INF] ✅ FoodAdminPanel started successfully!
+2025-11-07 17:31:52.157 +05:30 [INF] ✅ FoodAdminPanel started successfully!
+2025-11-07 17:34:33.609 +05:30 [INF] ✅ FoodAdminPanel started successfully!
+2025-11-07 17:37:26.057 +05:30 [INF] ✅ FoodAdminPanel started successfully!
+2025-11-07 17:42:10.874 +05:30 [INF] ✅ FoodAdminPanel started successfully!
+2025-11-07 17:42:34.381 +05:30 [INF] ✅ FoodAdminPanel started successfully!
+2025-11-07 17:45:43.320 +05:30 [INF] ✅ FoodAdminPanel started successfully!
+2025-11-07 17:51:50.422 +05:30 [INF] ✅ FoodAdminPanel started successfully!
+2025-11-07 17:58:24.931 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.

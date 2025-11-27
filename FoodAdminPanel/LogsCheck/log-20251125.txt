@@ -1,0 +1,44 @@
+2025-11-25 18:03:21 [INF] FoodAdminPanel started successfully!
+2025-11-25 18:03:28 [ERR] Error Page: An unexpected error occurred.
+2025-11-25 18:03:28 [ERR] Error Page: An unexpected error occurred.
+2025-11-25 18:09:36 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-25 18:12:00 [ERR] Error deleting category Id=6
+Microsoft.Data.SqlClient.SqlException (0x80131904): The DELETE statement conflicted with the REFERENCE constraint "FK_FoodItems_Categories". The conflict occurred in database "FoodAdminKioskDB", table "dbo.FoodItems", column 'CategoryId'.
+The statement has been terminated.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteNonQueryAsync>b__210_1(IAsyncResult result)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at FoodAdminPanel.Repository.MenuRepository.DeleteCategoryAsync(Int32 id) in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Repository\MenuRepository.cs:line 270
+   at FoodAdminPanel.Controllers.MenuController.DeleteCategory(Int32 id) in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Controllers\MenuController.cs:line 240
+ClientConnectionId:81f9a296-90c5-4917-aaa9-586bd3231686
+Error Number:547,State:0,Class:16
+2025-11-25 18:12:06 [ERR] Error deleting category Id=6
+Microsoft.Data.SqlClient.SqlException (0x80131904): The DELETE statement conflicted with the REFERENCE constraint "FK_FoodItems_Categories". The conflict occurred in database "FoodAdminKioskDB", table "dbo.FoodItems", column 'CategoryId'.
+The statement has been terminated.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteNonQueryAsync>b__210_1(IAsyncResult result)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at FoodAdminPanel.Repository.MenuRepository.DeleteCategoryAsync(Int32 id) in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Repository\MenuRepository.cs:line 270
+   at FoodAdminPanel.Controllers.MenuController.DeleteCategory(Int32 id) in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Controllers\MenuController.cs:line 240
+ClientConnectionId:81f9a296-90c5-4917-aaa9-586bd3231686
+Error Number:547,State:0,Class:16
+2025-11-25 18:16:29 [ERR] Error Page: An unexpected error occurred.
+2025-11-25 18:16:29 [ERR] Error Page: An unexpected error occurred.

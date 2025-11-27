@@ -1,0 +1,452 @@
+2025-11-19 18:02:10.452 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-19 18:02:22.400 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 18:02:22.621 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 18:02:32.076 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-19 18:18:54.167 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-19 18:19:01.048 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 18:19:01.389 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 18:19:10.576 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-19 18:34:07.475 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-19 18:34:12.242 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 18:34:12.379 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 18:34:19.596 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-19 18:39:23.223 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-19 18:39:26.741 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 18:39:26.956 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 18:39:34.303 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-19 18:55:06.967 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-19 18:55:11.577 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 18:55:11.726 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 18:55:24.947 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-19 18:56:08.782 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-19 18:56:11.952 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 18:56:12.012 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 18:56:25.727 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-19 19:09:09.873 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-19 19:09:13.490 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:09:13.599 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:09:22.326 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-19 19:09:32.792 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:09:37.142 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:17:57.074 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:22:33.837 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:22:58.507 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-19 19:23:02.083 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:23:02.178 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:23:09.586 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-19 19:42:23.244 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-19 19:42:28.938 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:42:29.064 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:43:09.821 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-19 19:43:12.727 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:43:12.808 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:43:19.411 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-19 19:46:46.022 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-19 19:46:49.697 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:46:49.768 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:46:56.017 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-19 19:50:03.692 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:53:30.072 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-19 19:53:33.847 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:53:33.952 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:53:39.700 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-19 19:54:52.204 +05:30 [ERR] Unhandled exception occurred.
+System.Exception: Error adding food item
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Procedure or function 'sp_AddFoodItem' expects parameter '@CategoryId', which was not supplied.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteNonQueryAsync>b__210_1(IAsyncResult result)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at FoodAdminPanel.Repository.MenuRepository.AddFoodItemAsync(FoodItemViewModel model)
+ClientConnectionId:3c43ed5b-cc90-4abf-8346-33665022075a
+Error Number:201,State:4,Class:16
+   --- End of inner exception stack trace ---
+   at FoodAdminPanel.Repository.MenuRepository.AddFoodItemAsync(FoodItemViewModel model)
+   at FoodAdminPanel.Controllers.MenuController.AddFood(FoodItemViewModel model)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at FoodAdminPanel.Middlewares.GlobalExceptionMiddleware.InvokeAsync(HttpContext context)
+2025-11-19 19:54:52.255 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:56:05.012 +05:30 [ERR] Unhandled exception occurred.
+System.Exception: Error adding food item
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Procedure or function 'sp_AddFoodItem' expects parameter '@CategoryId', which was not supplied.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteNonQuery(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteNonQueryAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.<>c.<InternalExecuteNonQueryAsync>b__210_1(IAsyncResult result)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at FoodAdminPanel.Repository.MenuRepository.AddFoodItemAsync(FoodItemViewModel model)
+ClientConnectionId:3c43ed5b-cc90-4abf-8346-33665022075a
+Error Number:201,State:4,Class:16
+   --- End of inner exception stack trace ---
+   at FoodAdminPanel.Repository.MenuRepository.AddFoodItemAsync(FoodItemViewModel model)
+   at FoodAdminPanel.Controllers.MenuController.AddFood(FoodItemViewModel model)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at FoodAdminPanel.Middlewares.GlobalExceptionMiddleware.InvokeAsync(HttpContext context)
+2025-11-19 19:56:05.049 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:59:10.317 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:59:11.032 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:59:39.753 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-19 19:59:44.052 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:59:44.137 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 19:59:58.628 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-19 20:10:54.930 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-19 20:10:58.591 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:10:58.837 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:11:04.999 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-19 20:13:04.177 +05:30 [ERR] Unhandled exception occurred.
+System.Exception: Error fetching food items
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'Category'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsyncCallback(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at FoodAdminPanel.Repository.MenuRepository.GetAllFoodItemsAsync() in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Repository\MenuRepository.cs:line 36
+ClientConnectionId:0c4c841c-5c19-4716-84aa-c8346cf8ac8f
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at FoodAdminPanel.Repository.MenuRepository.GetAllFoodItemsAsync() in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Repository\MenuRepository.cs:line 56
+   at FoodAdminPanel.Controllers.MenuController.FoodList() in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Controllers\MenuController.cs:line 45
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at FoodAdminPanel.Middlewares.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Middlewares\ExceptionHandlingMiddleware.cs:line 21
+2025-11-19 20:13:04.310 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:13:33.037 +05:30 [ERR] Unhandled exception occurred.
+System.Exception: Error fetching food items
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'Category'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsyncCallback(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at FoodAdminPanel.Repository.MenuRepository.GetAllFoodItemsAsync() in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Repository\MenuRepository.cs:line 36
+ClientConnectionId:0c4c841c-5c19-4716-84aa-c8346cf8ac8f
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at FoodAdminPanel.Repository.MenuRepository.GetAllFoodItemsAsync() in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Repository\MenuRepository.cs:line 56
+   at FoodAdminPanel.Controllers.MenuController.FoodList() in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Controllers\MenuController.cs:line 45
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at FoodAdminPanel.Middlewares.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Middlewares\ExceptionHandlingMiddleware.cs:line 21
+2025-11-19 20:13:33.070 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:14:30.710 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-19 20:14:33.924 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:14:33.993 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:14:38.757 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-19 20:14:44.620 +05:30 [ERR] Unhandled exception occurred.
+System.Exception: Error fetching food items
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'Category'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsyncCallback(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at FoodAdminPanel.Repository.MenuRepository.GetAllFoodItemsAsync() in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Repository\MenuRepository.cs:line 36
+ClientConnectionId:caa2d9c8-7c2d-489f-a794-b4ba399c6d60
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at FoodAdminPanel.Repository.MenuRepository.GetAllFoodItemsAsync() in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Repository\MenuRepository.cs:line 54
+   at FoodAdminPanel.Controllers.MenuController.FoodList() in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Controllers\MenuController.cs:line 35
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at FoodAdminPanel.Middlewares.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Middlewares\ExceptionHandlingMiddleware.cs:line 21
+2025-11-19 20:14:44.721 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:14:47.517 +05:30 [ERR] Unhandled exception occurred.
+System.Exception: Error fetching food items
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'Category'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsyncCallback(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at FoodAdminPanel.Repository.MenuRepository.GetAllFoodItemsAsync() in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Repository\MenuRepository.cs:line 36
+ClientConnectionId:caa2d9c8-7c2d-489f-a794-b4ba399c6d60
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at FoodAdminPanel.Repository.MenuRepository.GetAllFoodItemsAsync() in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Repository\MenuRepository.cs:line 54
+   at FoodAdminPanel.Controllers.MenuController.FoodList() in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Controllers\MenuController.cs:line 35
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at FoodAdminPanel.Middlewares.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Middlewares\ExceptionHandlingMiddleware.cs:line 21
+2025-11-19 20:14:47.557 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:17:07.740 +05:30 [ERR] Unhandled exception occurred.
+System.Exception: Error fetching food items
+ ---> Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'Category'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.CompleteAsyncExecuteReader(Boolean isInternal, Boolean forDescribeParameterEncryption)
+   at Microsoft.Data.SqlClient.SqlCommand.InternalEndExecuteReader(IAsyncResult asyncResult, Boolean isInternal, String endMethod)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderInternal(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsync(IAsyncResult asyncResult)
+   at Microsoft.Data.SqlClient.SqlCommand.EndExecuteReaderAsyncCallback(IAsyncResult asyncResult)
+   at System.Threading.Tasks.TaskFactory`1.FromAsyncCoreLogic(IAsyncResult iar, Func`2 endFunction, Action`1 endAction, Task`1 promise, Boolean requiresSynchronization)
+--- End of stack trace from previous location ---
+   at FoodAdminPanel.Repository.MenuRepository.GetAllFoodItemsAsync() in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Repository\MenuRepository.cs:line 36
+ClientConnectionId:caa2d9c8-7c2d-489f-a794-b4ba399c6d60
+Error Number:207,State:1,Class:16
+   --- End of inner exception stack trace ---
+   at FoodAdminPanel.Repository.MenuRepository.GetAllFoodItemsAsync() in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Repository\MenuRepository.cs:line 54
+   at FoodAdminPanel.Controllers.MenuController.FoodList() in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Controllers\MenuController.cs:line 35
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at FoodAdminPanel.Middlewares.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Middlewares\ExceptionHandlingMiddleware.cs:line 21
+2025-11-19 20:17:07.808 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:17:16.963 +05:30 [ERR] Unhandled exception occurred.
+System.Exception: Error fetching food items
+ ---> System.IndexOutOfRangeException: Category
+   at Microsoft.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   at Microsoft.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   at Microsoft.Data.SqlClient.SqlDataReader.get_Item(String name)
+   at FoodAdminPanel.Repository.MenuRepository.GetAllFoodItemsAsync() in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Repository\MenuRepository.cs:line 39
+   --- End of inner exception stack trace ---
+   at FoodAdminPanel.Repository.MenuRepository.GetAllFoodItemsAsync() in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Repository\MenuRepository.cs:line 54
+   at FoodAdminPanel.Controllers.MenuController.FoodList() in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Controllers\MenuController.cs:line 35
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.StatusCodePagesMiddleware.Invoke(HttpContext context)
+   at FoodAdminPanel.Middlewares.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Middlewares\ExceptionHandlingMiddleware.cs:line 21
+2025-11-19 20:17:16.983 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:18:26.515 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-19 20:18:30.690 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:18:30.960 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:18:35.799 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-19 20:18:52.847 +05:30 [ERR] Error occurred while loading edit page for FoodId=15
+System.Exception: Error fetching food item by ID
+ ---> System.IndexOutOfRangeException: Category
+   at Microsoft.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   at Microsoft.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   at Microsoft.Data.SqlClient.SqlDataReader.get_Item(String name)
+   at FoodAdminPanel.Repository.MenuRepository.GetFoodByIdAsync(Int32 id) in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Repository\MenuRepository.cs:line 111
+   --- End of inner exception stack trace ---
+   at FoodAdminPanel.Repository.MenuRepository.GetFoodByIdAsync(Int32 id) in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Repository\MenuRepository.cs:line 126
+   at FoodAdminPanel.Controllers.MenuController.EditFood(Int32 id) in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Controllers\MenuController.cs:line 80
+2025-11-19 20:19:30.545 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-19 20:19:34.463 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:19:34.573 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:19:40.217 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-19 20:19:59.276 +05:30 [ERR] Error occurred while loading edit page for FoodId=14
+System.Exception: Error fetching food item by ID
+ ---> System.IndexOutOfRangeException: Category
+   at Microsoft.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   at Microsoft.Data.SqlClient.SqlDataReader.get_Item(String name)
+   at FoodAdminPanel.Repository.MenuRepository.GetFoodByIdAsync(Int32 id) in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Repository\MenuRepository.cs:line 111
+   --- End of inner exception stack trace ---
+   at FoodAdminPanel.Repository.MenuRepository.GetFoodByIdAsync(Int32 id) in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Repository\MenuRepository.cs:line 126
+   at FoodAdminPanel.Controllers.MenuController.EditFood(Int32 id) in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Controllers\MenuController.cs:line 80
+2025-11-19 20:20:54.722 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-19 20:20:57.829 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:20:57.919 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:21:03.587 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-19 20:21:15.573 +05:30 [ERR] Error occurred while loading edit page for FoodId=14
+System.Exception: Error fetching food item by ID
+ ---> System.IndexOutOfRangeException: Category
+   at Microsoft.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   at Microsoft.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   at Microsoft.Data.SqlClient.SqlDataReader.get_Item(String name)
+   at FoodAdminPanel.Repository.MenuRepository.GetFoodByIdAsync(Int32 id) in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Repository\MenuRepository.cs:line 111
+   --- End of inner exception stack trace ---
+   at FoodAdminPanel.Repository.MenuRepository.GetFoodByIdAsync(Int32 id) in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Repository\MenuRepository.cs:line 126
+   at FoodAdminPanel.Controllers.MenuController.EditFood(Int32 id) in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Controllers\MenuController.cs:line 80
+2025-11-19 20:21:27.231 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-19 20:21:30.257 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:21:30.336 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:22:42.545 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-19 20:25:00.632 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-19 20:25:03.455 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:25:03.535 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:25:09.006 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-19 20:25:32.756 +05:30 [ERR] Error occurred while loading edit page for FoodId=14
+System.Exception: Error fetching food item by ID
+ ---> System.IndexOutOfRangeException: Category
+   at Microsoft.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   at Microsoft.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   at Microsoft.Data.SqlClient.SqlDataReader.get_Item(String name)
+   at FoodAdminPanel.Repository.MenuRepository.GetFoodByIdAsync(Int32 id) in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Repository\MenuRepository.cs:line 111
+   --- End of inner exception stack trace ---
+   at FoodAdminPanel.Repository.MenuRepository.GetFoodByIdAsync(Int32 id) in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Repository\MenuRepository.cs:line 126
+   at FoodAdminPanel.Controllers.MenuController.EditFood(Int32 id) in C:\Users\pc\OneDrive\Desktop\FoodAdminPannel\FoodAdminPanel\FoodAdminPanel\Controllers\MenuController.cs:line 80
+2025-11-19 20:26:01.183 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-19 20:26:04.607 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:26:04.708 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:26:11.288 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-19 20:26:21.227 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-19 20:26:24.998 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:26:25.092 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-19 20:26:31.106 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.

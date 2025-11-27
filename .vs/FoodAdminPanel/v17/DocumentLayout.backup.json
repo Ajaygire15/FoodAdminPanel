@@ -1,0 +1,195 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\pc\\OneDrive\\Desktop\\FoodAdminPannel\\FoodAdminPanel\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7AA4DD2-D2CD-4F72-B318-84E8088500D6}|FoodAdminPanel\\FoodAdminPanel.csproj|c:\\users\\pc\\onedrive\\desktop\\foodadminpannel\\foodadminpanel\\foodadminpanel\\views\\dashboard\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A7AA4DD2-D2CD-4F72-B318-84E8088500D6}|FoodAdminPanel\\FoodAdminPanel.csproj|solutionrelative:foodadminpanel\\views\\dashboard\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7AA4DD2-D2CD-4F72-B318-84E8088500D6}|FoodAdminPanel\\FoodAdminPanel.csproj|c:\\users\\pc\\onedrive\\desktop\\foodadminpannel\\foodadminpanel\\foodadminpanel\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7AA4DD2-D2CD-4F72-B318-84E8088500D6}|FoodAdminPanel\\FoodAdminPanel.csproj|solutionrelative:foodadminpanel\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7AA4DD2-D2CD-4F72-B318-84E8088500D6}|FoodAdminPanel\\FoodAdminPanel.csproj|c:\\users\\pc\\onedrive\\desktop\\foodadminpannel\\foodadminpanel\\foodadminpanel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7AA4DD2-D2CD-4F72-B318-84E8088500D6}|FoodAdminPanel\\FoodAdminPanel.csproj|solutionrelative:foodadminpanel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7AA4DD2-D2CD-4F72-B318-84E8088500D6}|FoodAdminPanel\\FoodAdminPanel.csproj|c:\\users\\pc\\onedrive\\desktop\\foodadminpannel\\foodadminpanel\\foodadminpanel\\models\\viewmodels\\transactionreportviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7AA4DD2-D2CD-4F72-B318-84E8088500D6}|FoodAdminPanel\\FoodAdminPanel.csproj|solutionrelative:foodadminpanel\\models\\viewmodels\\transactionreportviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7AA4DD2-D2CD-4F72-B318-84E8088500D6}|FoodAdminPanel\\FoodAdminPanel.csproj|c:\\users\\pc\\onedrive\\desktop\\foodadminpannel\\foodadminpanel\\foodadminpanel\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7AA4DD2-D2CD-4F72-B318-84E8088500D6}|FoodAdminPanel\\FoodAdminPanel.csproj|solutionrelative:foodadminpanel\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7AA4DD2-D2CD-4F72-B318-84E8088500D6}|FoodAdminPanel\\FoodAdminPanel.csproj|c:\\users\\pc\\onedrive\\desktop\\foodadminpannel\\foodadminpanel\\foodadminpanel\\repository\\dashboardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7AA4DD2-D2CD-4F72-B318-84E8088500D6}|FoodAdminPanel\\FoodAdminPanel.csproj|solutionrelative:foodadminpanel\\repository\\dashboardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7AA4DD2-D2CD-4F72-B318-84E8088500D6}|FoodAdminPanel\\FoodAdminPanel.csproj|c:\\users\\pc\\onedrive\\desktop\\foodadminpannel\\foodadminpanel\\foodadminpanel\\models\\viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7AA4DD2-D2CD-4F72-B318-84E8088500D6}|FoodAdminPanel\\FoodAdminPanel.csproj|solutionrelative:foodadminpanel\\models\\viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7AA4DD2-D2CD-4F72-B318-84E8088500D6}|FoodAdminPanel\\FoodAdminPanel.csproj|c:\\users\\pc\\onedrive\\desktop\\foodadminpannel\\foodadminpanel\\foodadminpanel\\repository\\idashboardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7AA4DD2-D2CD-4F72-B318-84E8088500D6}|FoodAdminPanel\\FoodAdminPanel.csproj|solutionrelative:foodadminpanel\\repository\\idashboardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7AA4DD2-D2CD-4F72-B318-84E8088500D6}|FoodAdminPanel\\FoodAdminPanel.csproj|c:\\users\\pc\\onedrive\\desktop\\foodadminpannel\\foodadminpanel\\foodadminpanel\\models\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7AA4DD2-D2CD-4F72-B318-84E8088500D6}|FoodAdminPanel\\FoodAdminPanel.csproj|solutionrelative:foodadminpanel\\models\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{26341fe2-71dd-46fd-bb1b-2e51a92a0d64}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TransactionReportViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Desktop\\FoodAdminPannel\\FoodAdminPanel\\FoodAdminPanel\\Models\\ViewModels\\TransactionReportViewModel.cs",
+              "RelativeDocumentMoniker": "FoodAdminPanel\\Models\\ViewModels\\TransactionReportViewModel.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Desktop\\FoodAdminPannel\\FoodAdminPanel\\FoodAdminPanel\\Models\\ViewModels\\TransactionReportViewModel.cs",
+              "RelativeToolTip": "FoodAdminPanel\\Models\\ViewModels\\TransactionReportViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:57:54.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dashboard.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Desktop\\FoodAdminPannel\\FoodAdminPanel\\FoodAdminPanel\\Models\\Dashboard.cs",
+              "RelativeDocumentMoniker": "FoodAdminPanel\\Models\\Dashboard.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Desktop\\FoodAdminPannel\\FoodAdminPanel\\FoodAdminPanel\\Models\\Dashboard.cs",
+              "RelativeToolTip": "FoodAdminPanel\\Models\\Dashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:56:20.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IDashboardRepository.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Desktop\\FoodAdminPannel\\FoodAdminPanel\\FoodAdminPanel\\Repository\\IDashboardRepository.cs",
+              "RelativeDocumentMoniker": "FoodAdminPanel\\Repository\\IDashboardRepository.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Desktop\\FoodAdminPannel\\FoodAdminPanel\\FoodAdminPanel\\Repository\\IDashboardRepository.cs",
+              "RelativeToolTip": "FoodAdminPanel\\Repository\\IDashboardRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:35:07.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DashboardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Desktop\\FoodAdminPannel\\FoodAdminPanel\\FoodAdminPanel\\Models\\ViewModels\\DashboardViewModel.cs",
+              "RelativeDocumentMoniker": "FoodAdminPanel\\Models\\ViewModels\\DashboardViewModel.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Desktop\\FoodAdminPannel\\FoodAdminPanel\\FoodAdminPanel\\Models\\ViewModels\\DashboardViewModel.cs",
+              "RelativeToolTip": "FoodAdminPanel\\Models\\ViewModels\\DashboardViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:27:03.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Desktop\\FoodAdminPannel\\FoodAdminPanel\\FoodAdminPanel\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "FoodAdminPanel\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Desktop\\FoodAdminPannel\\FoodAdminPanel\\FoodAdminPanel\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "FoodAdminPanel\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAowC4AAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T11:01:10.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DashboardRepository.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Desktop\\FoodAdminPannel\\FoodAdminPanel\\FoodAdminPanel\\Repository\\DashboardRepository.cs",
+              "RelativeDocumentMoniker": "FoodAdminPanel\\Repository\\DashboardRepository.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Desktop\\FoodAdminPannel\\FoodAdminPanel\\FoodAdminPanel\\Repository\\DashboardRepository.cs",
+              "RelativeToolTip": "FoodAdminPanel\\Repository\\DashboardRepository.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAYwGEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:58:41.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Desktop\\FoodAdminPannel\\FoodAdminPanel\\FoodAdminPanel\\Views\\Dashboard\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "FoodAdminPanel\\Views\\Dashboard\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Desktop\\FoodAdminPannel\\FoodAdminPanel\\FoodAdminPanel\\Views\\Dashboard\\Dashboard.cshtml",
+              "RelativeToolTip": "FoodAdminPanel\\Views\\Dashboard\\Dashboard.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAGgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-26T10:57:25.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Desktop\\FoodAdminPannel\\FoodAdminPanel\\FoodAdminPanel\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "FoodAdminPanel\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Desktop\\FoodAdminPannel\\FoodAdminPanel\\FoodAdminPanel\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "FoodAdminPanel\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T10:57:14.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\pc\\OneDrive\\Desktop\\FoodAdminPannel\\FoodAdminPanel\\FoodAdminPanel\\Program.cs",
+              "RelativeDocumentMoniker": "FoodAdminPanel\\Program.cs",
+              "ToolTip": "C:\\Users\\pc\\OneDrive\\Desktop\\FoodAdminPannel\\FoodAdminPanel\\FoodAdminPanel\\Program.cs",
+              "RelativeToolTip": "FoodAdminPanel\\Program.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAcwFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T09:35:40.633Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 67,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

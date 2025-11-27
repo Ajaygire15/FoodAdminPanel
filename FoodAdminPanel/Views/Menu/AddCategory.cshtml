@@ -1,0 +1,319 @@
+﻿@model FoodAdminPanel.Models.ViewModels.Category
+
+@{
+    ViewData["Title"] = "Add New Category";
+    var categoryList = ViewBag.CategoryList as List<FoodAdminPanel.Models.ViewModels.Category>;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - Food Admin Panel</title>
+
+    <link rel="stylesheet" href="~/assets/css/style.css" />
+
+    <style>
+        .card {
+            margin-top: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .switch {
+            position: relative;
+            display: inline-block;
+            width: 56px;
+            height: 28px;
+        }
+
+            .switch input {
+                display: none;
+            }
+
+        .slider {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: #e74c3c;
+            border-radius: 34px;
+            transition: .25s;
+        }
+
+            .slider:before {
+                position: absolute;
+                content: "";
+                height: 22px;
+                width: 22px;
+                left: 3px;
+                bottom: 3px;
+                background-color: white;
+                border-radius: 50%;
+                transition: .25s;
+            }
+
+        .switch input:checked + .slider {
+            background-color: #28a745;
+        }
+
+            .switch input:checked + .slider:before {
+                transform: translateX(28px);
+            }
+
+        .category-name[readonly] {
+            background-color: #f8f9fa;
+            border: 1px solid #ddd;
+        }
+
+        .search-box {
+            max-width: 300px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container mt-4">
+        <h2 class="mb-4">Add New Category</h2>
+
+        <div class="card shadow-lg border-0 rounded-4">
+            <div class="card-body">
+
+                <!-- Add Category Form -->
+                <form asp-action="AddCategory" method="post" id="addCategoryForm">
+                    @Html.AntiForgeryToken()
+
+                    <div class="form-group mb-3">
+                        <label asp-for="CategoryName" class="form-label fw-semibold"></label>
+                        <input asp-for="CategoryName" class="form-control form-control-lg" placeholder="Enter category name" />
+                        <span asp-validation-for="CategoryName" class="text-danger"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Add Category</button>
+                    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+                </form>
+
+                <!-- Search Box -->
+                <div class="d-flex justify-content-end mb-3">
+                    <input type="text" id="searchCategory" class="form-control search-box" placeholder="Search category">
+                </div>
+
+                <!-- Category Table -->
+                <div class="table-responsive">
+                    <table class="table table-bordered table-hover mt-3" id="categoryTable">
+                        <thead class="thead-dark">
+                            <tr>
+                                <th class="text-center" data-column="0">Sr No</th>
+                                <th data-column="1">Category Name</th>
+                                <th data-column="2">Status</th>
+                                <th data-column="3">Edit</th>
+                                <th data-column="4">Delete</th>
+                            </tr>
+                        </thead>
+                        <tbody id="categoryBody">
+                            @if (categoryList != null && categoryList.Any())
+                            {
+                                var sr = 1;
+                                foreach (var item in categoryList)
+                                {
+                                    <tr data-id="@item.CategoryId">
+                                        <td class="row-number">@sr</td>
+                                        <td>
+                                            <input type="text" class="form-control category-name" data-id="@item.CategoryId" value="@item.CategoryName" readonly />
+                                        </td>
+                                        <td class="text-center">
+                                            <label class="switch">
+                                                <input type="checkbox" class="toggle-status" data-id="@item.CategoryId" @(item.Status ? "checked" : "") />
+                                                <span class="slider"></span>
+                                            </label>
+                                        </td>
+                                        <td class="text-center">
+                                            <button type="button" class="btn btn-sm btn-outline-primary edit-btn" data-id="@item.CategoryId">Edit</button>
+                                        </td>
+                                        <td class="text-center">
+                                            <button type="button" class="btn btn-sm btn-danger delete-btn" data-id="@item.CategoryId">Delete</button>
+                                        </td>
+                                    </tr>
+                                    sr++;
+                                }
+                            }
+                            else
+                            {
+                                <tr>
+                                    <td colspan="5" class="text-center">No categories found.</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="col-md-8 text-end">
+                    <span id="recordCountCategory" class="fw-bold"></span>
+                </div>
+
+                <!-- Pagination -->
+                <nav>
+                    <ul id="paginationCategory" class="pagination justify-content-center"></ul>
+                </nav>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- JS Libraries -->
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="~/assets/js/simpleTable.js" asp-append-version="true"></script>
+
+    <script>
+        // Table search fix
+        function extractCellText(cell) {
+            let input = $(cell).find("input");
+            if (input.length) return input.val().toLowerCase();
+            return $(cell).text().toLowerCase();
+        }
+
+        const originalSetupTable = setupSimpleTable;
+        setupSimpleTable = function (tableId, searchId, paginationId, pageSize, recordCountId) {
+            originalSetupTable(tableId, searchId, paginationId, pageSize, recordCountId);
+            $("#" + searchId).off("keyup").on("keyup", function () {
+                let value = $(this).val().toLowerCase();
+                $("#" + tableId + " tbody tr").each(function () {
+                    let row = $(this), match = false;
+                    row.find("td").each(function () {
+                        if (extractCellText(this).indexOf(value) > -1) match = true;
+                    });
+                    row.toggle(match);
+                });
+            });
+        };
+
+        $(document).ready(function () {
+            setupSimpleTable("categoryTable", "searchCategory", "paginationCategory", 5, "recordCountCategory");
+
+            var token = $('input[name="__RequestVerificationToken"]').first().val();
+            function getHeaders() { return { 'RequestVerificationToken': token }; }
+
+            // ===== Show SweetAlert for server messages (AddCategory) =====
+            @if (TempData["Success"] != null)
+            {
+                    <text>
+                    Swal.fire({
+                        icon: 'success',
+                        title: '@TempData["Success"]',
+                        timer: 1500,
+                        showConfirmButton: false
+                    });
+                    </text>
+            }
+            @if (TempData["Error"] != null)
+            {
+                    <text>
+                    Swal.fire({
+                        icon: 'error',
+                        title: '@TempData["Error"]',
+                        timer: 1500,
+                        showConfirmButton: false
+                    });
+                    </text>
+            }
+
+            // ===== Edit / Save =====
+            $(document).on('click', '.edit-btn', function () {
+                var id = $(this).data('id');
+                var $input = $("input.category-name[data-id='" + id + "']");
+                if ($input.prop('readonly')) {
+                    $input.prop('readonly', false).focus().select();
+                    $(this).text('Save').removeClass('btn-outline-primary').addClass('btn-primary');
+                } else {
+                    saveCategoryName(id, $input.val().trim(), $input, $(this));
+                }
+            });
+
+            $(document).on('keydown', '.category-name', function (e) {
+                if (e.key === 'Enter') {
+                    e.preventDefault();
+                    var id = $(this).data('id');
+                    saveCategoryName(id, $(this).val().trim(), $(this), $(".edit-btn[data-id='" + id + "']"));
+                }
+            });
+
+            $(document).on('blur', '.category-name', function () {
+                var $input = $(this);
+                if (!$input.prop('readonly')) {
+                    var id = $input.data('id');
+                    saveCategoryName(id, $input.val().trim(), $input, $(".edit-btn[data-id='" + id + "']"));
+                }
+            });
+
+            function saveCategoryName(id, name, $input, $btn) {
+                if (!name) {
+                    Swal.fire('Error', 'Category name cannot be empty', 'error');
+                    $input.focus();
+                    return;
+                }
+                $.ajax({
+                    url: '/Menu/UpdateCategoryName',
+                    method: 'POST',
+                    headers: getHeaders(),
+                    data: { id: id, name: name },
+                    success: function (res) {
+                        if (res && res.success) {
+                            $input.prop('readonly', true);
+                            $btn.text('Edit').removeClass('btn-primary').addClass('btn-outline-primary');
+                            Swal.fire({ icon: 'success', title: 'Saved', timer: 1200, showConfirmButton: false });
+                        } else {
+                            Swal.fire('Error', res.message || 'Failed to save', 'error');
+                        }
+                    }
+                });
+            }
+
+            // ===== Status toggle =====
+            $(document).on('change', '.toggle-status', function () {
+                var id = $(this).data('id');
+                var status = $(this).is(':checked');
+                $.ajax({
+                    url: '/Menu/ToggleStatus',
+                    method: 'POST',
+                    headers: getHeaders(),
+                    data: { id: id, status: status },
+                    success: function (res) {
+                        if (res && res.success) {
+                            Swal.fire({ icon: 'success', title: 'Status updated', timer: 1000, showConfirmButton: false });
+                        } else {
+                            Swal.fire('Error', res.message || 'Failed to update status', 'error');
+                        }
+                    }
+                });
+            });
+
+            // ===== Delete =====
+            $(document).on('click', '.delete-btn', function () {
+                var id = $(this).data('id');
+                var row = $("tr[data-id='" + id + "']");
+                Swal.fire({
+                    title: 'Are you sure?',
+                    icon: 'warning',
+                    showCancelButton: true,
+                    confirmButtonText: 'Yes, delete'
+                }).then(result => {
+                    if (result.isConfirmed) {
+                        $.post('/Menu/DeleteCategory', { id: id }, res => {
+                            if (res.success) {
+                                row.remove();
+                                setupSimpleTable("categoryTable", "searchCategory", "paginationCategory", 5, "recordCountCategory");
+                                Swal.fire({ icon: 'success', title: 'Deleted', timer: 1200, showConfirmButton: false });
+                            } else {
+                                Swal.fire('Error', res.message || 'Failed to delete', 'error');
+                            }
+                        });
+                    }
+                });
+            });
+
+        });
+    </script>
+
+</body>
+</html>

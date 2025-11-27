@@ -1,0 +1,180 @@
+﻿@model FoodAdminPanel.Models.ViewModels.DashboardViewModel
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0, minimal-ui">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="description" content="" />
+    <meta name="keywords" content="">
+    <meta name="author" content="Phoenixcoded" />
+    <!-- Favicon icon -->
+    <link rel="icon" href="~/assets/images/favicon.ico" type="image/x-icon">
+
+    <!-- vendor css -->
+    <link rel="stylesheet" href="~/assets/css/style.css">
+</head>
+<body>
+    <div class="row">
+        <!-- Total Orders -->
+        <div class="col-md-4">
+            <div class="card flat-card widget-primary-card">
+                <div class="row-table">
+                    <div class="col-sm-3 card-body">
+                        <i class="feather icon-star-on"></i>
+                    </div>
+                    <div class="col-sm-9">
+                        <h3 class="text-white">@Model.TotalOrders</h3>
+                        <h6>Total Orders</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Monthly Revenue -->
+        <div class="col-md-4">
+            <div class="card flat-card widget-purple-card">
+                <div class="row-table">
+                    <div class="col-sm-3 card-body">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <div class="col-sm-9">
+                        <h3 class ="text-white">@Model.MonthlyRevenue.ToString("C")</h3>
+                        <h6>Monthly Revenue</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+
+        <div class="col-md-4">
+            <div class="card flat-card widget-primary-card">
+                <div class="row-table">
+                    <div class="col-sm-3 card-body">
+                        <i class="feather icon-star-on"></i>
+                    </div>
+                    <div class="col-sm-9">
+                        <h3 class="text-white">@Model.MonthlyOrders</h3>
+                        <h6>Monthly Orders</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+    <!-- Charts -->
+    <div class="row mt-4">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header"><h5>Product Distribution</h5></div>
+                <div class="card-body">
+                    <canvas id="productPieChart" height="300"></canvas>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header"><h5>Monthly Transactions</h5></div>
+                <div class="card-body">
+                    <canvas id="transactionLineChart" height="300"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Recent Orders -->
+    <div class="row mt-4">
+        <div class="col-md-12">
+            <div class="card">
+                <div class="card-header"><h5>Recent Orders</h5></div>
+                <div class="card-body">
+                    <table class="table table-bordered">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Total</th>
+                                <th>Date</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var order in Model.RecentOrders)
+                            {
+                                <tr>
+                                    <td>@order.Name</td>
+                                    <td>@order.Total.ToString("C")</td>
+                                    <td>@order.Date.ToShortDateString()</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="~/assets/js/vendor-all.min.js"></script>
+    <script src="~/assets/js/plugins/bootstrap.min.js"></script>
+    <script src="~/assets/js/pcoded.min.js"></script>
+    <script src="~/assets/js/plugins/apexcharts.min.js"></script>
+    <script src="~/assets/js/pages/dashboard-main.js"></script>
+</body>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        // 🥧 Product Distribution Pie Chart
+        var productLabels = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.ProductDistribution.Select(p => p.Name)));
+        var productData = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.ProductDistribution.Select(p => p.Count)));
+
+        new Chart(document.getElementById('productPieChart'), {
+            type: 'pie',
+            data: {
+                labels: productLabels,
+                datasets: [{
+                    data: productData,
+                    backgroundColor: ['#FF6384','#36A2EB','#FFCE56','#4BC0C0']
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    legend: { position: 'bottom' },
+                    title: { display: true, text: 'Product Distribution' }
+                }
+            }
+        });
+
+        // 📈 Monthly Transactions Line Chart
+        var monthLabels = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.MonthlyTransactions.Select(m => m.Month)));
+        var monthData = @Html.Raw(System.Text.Json.JsonSerializer.Serialize(Model.MonthlyTransactions.Select(m => m.Amount)));
+
+        new Chart(document.getElementById('transactionLineChart'), {
+            type: 'line',
+            data: {
+                labels: monthLabels,
+                datasets: [{
+                    label: 'Transaction Amount',
+                    data: monthData,
+                    borderColor: '#36A2EB',
+                    backgroundColor: 'rgba(54,162,235,0.2)',
+                    fill: true,
+                    tension: 0.3
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: {
+                    title: { display: true, text: 'Monthly Transactions' }
+                },
+                scales: {
+                    y: { beginAtZero: true }
+                }
+            }
+        });
+    </script>
+}

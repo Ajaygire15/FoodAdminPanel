@@ -1,0 +1,4 @@
+2025-11-21 12:08:36.638 +05:30 [INF] FoodAdminPanel started successfully!
+2025-11-21 12:08:46.824 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-21 12:08:47.123 +05:30 [ERR] Error Page: An unexpected error occurred.
+2025-11-21 12:08:54.278 +05:30 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.

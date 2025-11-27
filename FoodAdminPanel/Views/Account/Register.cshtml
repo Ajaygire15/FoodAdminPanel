@@ -1,0 +1,243 @@
+﻿@model FoodAdminPanel.Models.ViewModels.RegisterViewModel
+@{
+    ViewData["Title"] = "User Registration";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+    <title>@ViewData["Title"] - Profile Register</title>
+    <link rel="icon" href="~/assets/images/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="~/assets/css/style.css" />
+
+    <style>
+        .card {
+            margin-top: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .form-group label {
+            font-weight: 500;
+        }
+
+        .btn-submit {
+            margin-top: 15px;
+        }
+
+        h2 {
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+    </style>
+    <style>
+        .preview-box {
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+            .preview-box:hover {
+                transform: translateY(-3px);
+                box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+            }
+
+        .overlay-text {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .show-overlay {
+            opacity: 1 !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2>@ViewData["Title"]</h2>
+    </div>
+
+
+        <!-- Registration Card -->
+    <div class="card shadow-lg border-0 rounded-4">
+        <div class="card-body p-4">
+               
+                <form asp-action="Register" method="post" enctype="multipart/form-data">
+                <div class="row g-4">
+
+                        <!-- Name Fields -->
+                        <div class="form-group col-md-4">
+                            <label asp-for="FirstName" class="form-label">First Name</label>
+                            <input asp-for="FirstName" class="form-control" placeholder="Enter first name" />
+                            <span asp-validation-for="FirstName" class="text-danger small"></span>
+                        </div>
+
+                        <div class="form-group col-md-4">
+                            <label asp-for="MiddleName" class="form-label">Middle Name</label>
+                            <input asp-for="MiddleName" class="form-control" placeholder="Enter middle name" />
+                            <span asp-validation-for="MiddleName" class="text-danger small"></span>
+                        </div>
+
+                        <div class="form-group col-md-4">
+                            <label asp-for="LastName" class="form-label">Last Name</label>
+                            <input asp-for="LastName" class="form-control" placeholder="Enter last name" />
+                            <span asp-validation-for="LastName" class="text-danger small"></span>
+                        </div>
+
+                        <!-- Email & Mobile -->
+                        <div class="form-group col-md-6">
+                            <label asp-for="Email" class="form-label">Email</label>
+                            <input asp-for="Email" type="email" class="form-control" placeholder="Enter email" />
+                            <span asp-validation-for="Email" class="text-danger small"></span>
+                        </div>
+
+                        <div class="form-group col-md-6">
+                            <label for="Mobile">Mobile Number</label>
+                            <input type="text"
+                                   id="Mobile"
+                                   name="Mobile"
+                                   class="form-control"
+                                   placeholder="Enter 10-digit mobile number"
+                                   maxlength="10"
+                                   pattern="\d{10}"
+                                   onkeypress="return event.charCode >= 48 && event.charCode <= 57"
+                                   required />
+                            <span asp-validation-for="Mobile" class="text-danger small"></span>
+                        </div>
+
+                        <!-- Address -->
+                        <div class="form-group col-12">
+                            <label asp-for="Address" class="form-label">Address</label>
+                            <textarea asp-for="Address" class="form-control" rows="3"
+                                      placeholder="Enter full address with city, state, and pincode"></textarea>
+                            <span asp-validation-for="Address" class="text-danger small"></span>
+                        </div>
+
+                        <!-- Username & Password -->
+                        <div class="form-group col-md-4">
+                            <label asp-for="Username" class="form-label">Username</label>
+                            <input asp-for="Username" class="form-control" placeholder="Enter username" />
+                            <span asp-validation-for="Username" class="text-danger small"></span>
+                        </div>
+
+                        <div class="form-group col-md-4">
+                            <label asp-for="Password" class="form-label">Password</label>
+                            <input asp-for="Password" type="password" class="form-control" placeholder="Enter password" />
+                            <span asp-validation-for="Password" class="text-danger small"></span>
+                        </div>
+
+                        <div class="form-group col-md-4">
+                            <label asp-for="ConfirmPassword" class="form-label">Confirm Password</label>
+                            <input asp-for="ConfirmPassword" type="password" class="form-control" placeholder="Re-enter password" />
+                            <span asp-validation-for="ConfirmPassword" class="text-danger small"></span>
+                        </div>
+
+                        <!-- Role -->
+                        <div class="form-group col-md-6">
+                            <label asp-for="Role" class="form-label">Select Role</label>
+                            <select asp-for="Role" class="form-control">
+                                <option value="">-- Select Role --</option>
+                                <option value="Admin">Admin</option>
+                                <option value="staffUser">Staff</option>
+                            </select>
+                            <span asp-validation-for="Role" class="text-danger small"></span>
+                        </div>
+
+                        <!-- Profile Image -->
+                        <div class="form-group col-md-6">
+                            <label asp-for="ProfileImage" class="form-label">Profile Image</label>
+                            <input asp-for="ProfileImage" type="file" class="form-control" accept="image/*" id="profileImageInput" />
+                            <small class="text-muted d-block mt-1">Allowed: jpg, png, gif</small>
+                            <span asp-validation-for="ProfileImage" class="text-danger small"></span>
+                        </div>
+
+                        <!-- Image Preview -->
+                        <div class="col-12 text-center my-3 preview-box">
+                            <img id="profilePreview"
+                                 src="~/assets/images/istockphoto-1341046662-612x612.jpg"
+                                 alt="Preview"
+                                 class="rounded-circle border shadow-sm"
+                                 width="140"
+                                 height="140"
+                                 style="object-fit: cover;" />
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div class="col-12 text-center">
+                            <button type="submit" class="btn btn-success btn-lg px-5">
+                                <i class="bi bi-check-circle me-2"></i> Register
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+
+    @section Scripts {
+        <partial name="_ValidationScriptsPartial" />
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+        <!-- Live Image Preview -->
+        <script>
+            document.addEventListener("DOMContentLoaded", function () {
+                const input = document.getElementById('profileImageInput');
+                const preview = document.getElementById('profilePreview');
+
+                input?.addEventListener('change', function (evt) {
+                    const file = evt.target.files[0];
+                    if (!file) return;
+
+                    if (!file.type.startsWith('image/')) {
+                        Swal.fire({
+                            icon: 'warning',
+                            title: 'Invalid file type',
+                            text: 'Please upload a valid image file.'
+                        });
+                        evt.target.value = '';
+                        return;
+                    }
+
+                    const reader = new FileReader();
+                    reader.onload = e => preview.src = e.target.result;
+                    reader.readAsDataURL(file);
+                });
+            });
+        </script>
+
+        @if (TempData["Success"] != null)
+        {
+            <script>
+                Swal.fire({
+                    icon: 'success',
+                    title: 'Registration Complete!',
+                    text: '@TempData["Success"]',
+                    showConfirmButton: false,
+                    timer: 2000
+                }).then(() => {
+                    window.location.href = '/Account/Login';
+                });
+            </script>
+        }
+
+        @if (ViewBag.Error != null)
+        {
+            <script>
+                Swal.fire({
+                    icon: 'error',
+                    title: 'Oops...',
+                    text: '@ViewBag.Error'
+                });
+            </script>
+        }
+    }
+</body>
+</html>

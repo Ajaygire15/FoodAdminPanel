@@ -1,0 +1,218 @@
+2025-11-27 09:36:28 [ERR] An exception occurred while iterating over the results of a query for context type 'FoodAdminPanel.Data.ApplicationDbContext'.
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method284(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method284(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+2025-11-27 09:42:52 [ERR] An exception occurred while iterating over the results of a query for context type 'FoodAdminPanel.Data.ApplicationDbContext'.
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method284(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method284(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+2025-11-27 09:43:17 [ERR] An exception occurred while iterating over the results of a query for context type 'FoodAdminPanel.Data.ApplicationDbContext'.
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method284(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method284(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+2025-11-27 09:44:57 [INF] FoodAdminPanel started successfully!
+2025-11-27 09:45:04 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:45:04 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:45:13 [WRN] No store type was specified for the decimal property 'Price' on entity type 'Dashboard'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-27 09:45:13 [WRN] No store type was specified for the decimal property 'Price' on entity type 'FoodItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-27 09:45:13 [WRN] No store type was specified for the decimal property 'Amount' on entity type 'MonthlyTransactionViewModel'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-27 09:45:13 [WRN] No store type was specified for the decimal property 'Total' on entity type 'RecentTransactionViewModel'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2025-11-27 09:45:24 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:45:44 [ERR] An exception occurred while iterating over the results of a query for context type 'FoodAdminPanel.Data.ApplicationDbContext'.
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+2025-11-27 09:45:44 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:45:44 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:45:44 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:45:44 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:45:44 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:45:57 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:46:35 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:46:35 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:46:35 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:46:35 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:46:35 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:46:47 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:47:50 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:48:07 [ERR] An exception occurred while iterating over the results of a query for context type 'FoodAdminPanel.Data.ApplicationDbContext'.
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+2025-11-27 09:48:07 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:48:07 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:48:08 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:48:08 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:48:08 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:50:03 [ERR] An exception occurred while iterating over the results of a query for context type 'FoodAdminPanel.Data.ApplicationDbContext'.
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+2025-11-27 09:50:04 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:50:04 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:50:04 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:50:04 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:50:04 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:50:41 [ERR] An exception occurred while iterating over the results of a query for context type 'FoodAdminPanel.Data.ApplicationDbContext'.
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+2025-11-27 09:50:41 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:50:41 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:50:41 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:50:41 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:50:41 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:50:52 [ERR] An exception occurred while iterating over the results of a query for context type 'FoodAdminPanel.Data.ApplicationDbContext'.
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+2025-11-27 09:50:53 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:50:53 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:50:53 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:50:53 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:50:53 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:51:55 [ERR] An exception occurred while iterating over the results of a query for context type 'FoodAdminPanel.Data.ApplicationDbContext'.
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+2025-11-27 09:52:31 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:52:31 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:54:42 [ERR] An exception occurred while iterating over the results of a query for context type 'FoodAdminPanel.Data.ApplicationDbContext'.
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at Microsoft.Data.SqlClient.SqlDataReader.GetDecimal(Int32 i)
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+2025-11-27 09:57:16 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:57:16 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:57:33 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:57:37 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:59:02 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:59:16 [ERR] An exception occurred while iterating over the results of a query for context type 'FoodAdminPanel.Data.ApplicationDbContext'.
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+2025-11-27 09:59:17 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 09:59:17 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 10:00:10 [ERR] An exception occurred while iterating over the results of a query for context type 'FoodAdminPanel.Data.ApplicationDbContext'.
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+2025-11-27 10:32:20 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 10:32:20 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 10:33:45 [ERR] An exception occurred while iterating over the results of a query for context type 'FoodAdminPanel.Data.ApplicationDbContext'.
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+2025-11-27 10:33:46 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 10:33:46 [ERR] Error Page: An unexpected error occurred.
+2025-11-27 10:34:10 [ERR] An exception occurred while iterating over the results of a query for context type 'FoodAdminPanel.Data.ApplicationDbContext'.
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+2025-11-27 10:35:38 [ERR] An exception occurred while iterating over the results of a query for context type 'FoodAdminPanel.Data.ApplicationDbContext'.
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+2025-11-27 10:36:07 [ERR] An exception occurred while iterating over the results of a query for context type 'FoodAdminPanel.Data.ApplicationDbContext'.
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
+System.InvalidCastException: Unable to cast object of type 'System.String' to type 'System.Decimal'.
+   at Microsoft.Data.SqlClient.SqlBuffer.get_Decimal()
+   at lambda_method180(Closure, QueryContext, DbDataReader, Int32[])
+   at Microsoft.EntityFrameworkCore.Query.Internal.FromSqlQueryingEnumerable`1.Enumerator.MoveNext()
